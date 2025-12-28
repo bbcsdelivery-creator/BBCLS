@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBCL Delivery | Kano's Most Reliable Courier</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.0/lucide.min.js"></script>
+    <style>
+        :root {
+            --dark-blue: #001f3f;
+            --accent-blue: #003366;
+            --white: #ffffff;
+            --light-gray: #f4f4f4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--white);
+            color: var(--dark-blue);
+            line-height: 1.6;
+        }
+
+        header {
+            background: var(--dark-blue);
+            color: var(--white);
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .hero {
+            padding: 3rem 1.5rem;
+            text-align: center;
+            background: linear-gradient(rgba(0,31,63,0.9), rgba(0,31,63,0.9)), url('https://images.unsplash.com/photo-1580674684081-7617fbf3d745?auto=format&fit=crop&q=80&w=1000');
+            background-size: cover;
+            color: var(--white);
+        }
+
+        .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.1rem; margin-bottom: 2rem; opacity: 0.9; }
+
+        .btn {
+            display: inline-block;
+            background: var(--white);
+            color: var(--dark-blue);
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: transform 0.2s;
+        }
+
+        .btn:active { transform: scale(0.95); }
+
+        .services { padding: 2rem; }
+        .service-card {
+            background: var(--light-gray);
+            padding: 1.5rem;
+            border-radius: 15px;
+            margin-bottom: 1.5rem;
+            border-left: 5px solid var(--dark-blue);
+        }
+
+        .vip-card {
+            background: var(--dark-blue);
+            color: var(--white);
+            border-left: 5px solid #ffd700;
+        }
+
+        .price { font-weight: 800; font-size: 1.2rem; color: #2ecc71; }
+        .vip-card .price { color: #ffd700; }
+
+        .areas {
+            background: var(--light-gray);
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .area-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 1rem;
+        }
+
+        .tag {
+            background: var(--white);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            border: 1px solid #ddd;
+        }
+
+        footer {
+            background: #00152b;
+            color: var(--white);
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .social-links { margin: 1rem 0; }
+        .social-links a { color: white; margin: 0 10px; text-decoration: none; }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">BBCL</div>
+    </header>
+
+    <section class="hero">
+        <h1>Kano's Fastest Small Package Delivery</h1>
+        <p>Reliable pickup and drop-off across the city. Small packages, takeaways, and documents handled with care.</p>
+        <a href="https://wa.me/2348083779058?text=Hello%20BBCL,%20I%20want%20to%20request%20a%20delivery." class="btn">Book Now (WhatsApp)</a>
+    </section>
+
+    <section class="services">
+        <div class="service-card">
+            <h3>☀️ Daily Delivery</h3>
+            <p>10:00 AM — 6:00 PM</p>
+            <p>Perfect for food, documents, and retail items.</p>
+            <p class="price">Starts from ₦2,000 (Negotiable)</p>
+        </div>
+
+        <div class="service-card vip-card">
+            <h3>🌙 Night VIP Service</h3>
+            <p>10:00 PM — 5:00 AM</p>
+            <p>Special late-night service. Riders are fully tracked for your safety.</p>
+            <p class="price">Starts from ₦5,000</p>
+        </div>
+    </section>
+
+    <section class="areas">
+        <h3>Areas We Cover in Kano</h3>
+        <div class="area-tags">
+            <span class="tag">Nasarawa GRA</span> <span class="tag">Hotoro</span>
+            <span class="tag">Tarauni</span> <span class="tag">Fagge</span>
+            <span class="tag">BUK</span> <span class="tag">Gidan Sarki</span>
+            <span class="tag">Sabon Gari</span> <span class="tag">Audu Bako Way</span>
+            <span class="tag">Hospital Road</span> <span class="tag">Amadu Bello Way</span>
+            <span class="tag">Murtala Muhammad Way</span> <span class="tag">Hadeja Road</span>
+            <span class="tag">State Road</span>
+        </div>
+    </section>
+
+    <footer>
+        <p>Contact BBCL Delivery</p>
+        <p>Email: Bbcsdelivery@gmail.com</p>
+        <div class="social-links">
+            <a href="https://instagram.com/official_bbcls">Instagram: @official_bbcls</a>
+        </div>
+        <p>© 2024 BBCL Delivery - Kano, Nigeria</p>
+    </footer>
+
+    <a href="https://wa.me/2348083779058" class="whatsapp-float">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="35" alt="WA">
+    </a>
+
+</body>
+</html>
